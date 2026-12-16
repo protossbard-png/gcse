@@ -33,3 +33,11 @@ Active · 16 December 2026 · Confirms the two CPU placements left open in D15. 
 **Year 2 · T0018 CPU Architecture** · Recall the cycle and explain why each stage is needed. Link the control unit, ALU and cache to the work being done. Distinguish the program counter (PC), memory address register (MAR), memory data register (MDR) and accumulator (ACC) by purpose and contents. Explain the stored-program concept, shared memory for instructions and data.
 
 Clarification on 16 December 2026 · All CPU performance objectives sit in Year 1. Omit the shared-memory bottleneck. No memorised sequence of register transfers is needed. S0001 links both units deliberately. Year 1 establishes the cycle and Year 2 uses it to explain the architecture.
+
+## D17 · Introduce subprograms through decomposition
+
+Active · 16 December 2026 · Year 1 Computational Thinking (T0003, draft section 3).
+
+Pupils often struggle with subprograms. Introduce the vocabulary early so later programming instructions are easier to understand. Distinguish breaking down a problem from giving a named set of instructions a job. Pupils should identify a suitable job, explain why it can be reused and follow a call back to the main algorithm. Use a familiar example without syntax.
+
+Revisit calls in flowcharts and relationships in structure diagrams. This introduces part of S0133. It leaves the wider programming boundary and the proposed standalone Year 2 section open.

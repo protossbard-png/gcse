@@ -24,10 +24,12 @@ Slide 10 · OCR 1.2.3
 
 ### 3. Computational thinking
 
-Slide 1 · OCR 2.1.1, 2.1.2
+Slide 1 and teacher addition · OCR 2.1.1, 2.1.2 and introduction to 2.2.3
 
 - Apply abstraction, decomposition and algorithmic thinking.
 - Identify inputs, processes and outputs for a given problem.
+- Use decomposition to identify smaller jobs. Introduce a subprogram as a named set of instructions that performs one job when called. Show how control returns to the main algorithm.
+- Trace two rounds of a quiz. Each round calls the same “Check answer” subprogram with different answers. Ask pupils to show where the quiz continues after each call. No coding required.
 
 ### 4. Variables, data types and expressions
 
@@ -41,7 +43,7 @@ Slide 11 · OCR 2.2.1, 2.2.2, 2.2.3
 Slide 3 · OCR 2.1.2, 2.2.1
 
 - Use sequence, selection, count-controlled and condition-controlled loops, and Boolean conditions.
-- Read and draw flowcharts, including labelled branches and subprogram symbols. Write pseudocode, read OCR reference language and trace variables and outputs.
+- Read and draw flowcharts, including labelled branches and subprogram symbols. Follow the quiz call and return from section 3. Write pseudocode, read OCR reference language and trace variables and outputs.
 
 ### 6. Primary storage
 
@@ -160,7 +162,7 @@ Slide 4 · OCR 2.1.3
 
 ### 21. Subprograms and scope
 
-SOW 19 · OCR 2.2.3
+SOW 19 · OCR 2.2.3 · Proposed follow-up to section 3. Placement of detailed programming content remains under review.
 
 - Choose procedures or functions. Trace arguments, parameters and return values.
 - Distinguish local and global variables and constants. Pass and return arrays.
@@ -171,7 +173,7 @@ SOW 19 · OCR 2.2.3
 
 SOW 99–101 · OCR 2.1.2
 
-- Draw structure diagrams and connect subproblems. Combine nested selection and iteration.
+- Draw structure diagrams showing how the main task uses the subprograms first introduced in section 3. Combine nested selection and iteration.
 - Create, complete, correct and refine algorithms using flowcharts, pseudocode and OCR Exam Reference Language.
 
 **Revisits Year 1 sections 1, 3, 5** · Decompose a problem, then use a trace to locate a wrong Boolean branch inside a loop and fix it.

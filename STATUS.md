@@ -4,7 +4,7 @@
 
 **Scope update · [D14](decisions/programming.md)** · Practical Python belongs entirely to the separate programming project. Keep SQL, defensive design, testing, algorithms, pseudocode, tracing and exam-style programming concepts in GCSE.
 
-**Next task P1.3** · Review the [30 proposed divisions](map/draft.md) with the teacher. The [coverage check](map/draft-coverage.csv) accounts for all 157 requirements. Only the CPU years are agreed. Keep the 33 source blocks and draft section numbers distinct until agreed. W0002 remains open. Then reconcile IDs and evidence links before Phase 2.
+**Next task P1.3** · Review the [30 proposed divisions](map/draft.md) with the teacher. The [coverage check](map/draft-coverage.csv) accounts for all 157 requirements. CPU years and the Year 1 introduction to subprograms in Computational Thinking are agreed. See [D17](decisions/curriculum.md#d17--introduce-subprograms-through-decomposition). The wider theory and programming boundary remains under review. Keep the 33 source blocks and draft section numbers distinct until agreed. W0002 remains open. Then reconcile IDs and evidence links before Phase 2.
 
 - [Audit findings](map/phase-1.md) · [157 requirement summaries](map/spec.csv) · [33 provisional topic blocks](map/topics.csv) · [162 evidence links](map/audit.csv).
 - Latest work · verified OCR J277 v3.1 (May 2026), compared all three workbook tabs and 19 organiser slides, and reconciled 88 numbered entries. See [roadmap](ROADMAP.md). Phases 2–8 pending.
