@@ -1,5 +1,7 @@
 # Curriculum and resource map
 
+Apply [D14](../decisions/programming.md) across both strands. Map all J277 concepts. Record any exclusively practical Python delivery separately in the audit notes with the relevant specification reference. Exclude practical Python files from the register and both completion measures.
+
 Use UTF-8 CSV, one row per record. Quote text containing commas. IDs use a permanent letter and four digits allocated in sequence. Keep IDs independent of ordering and OCR numbers. Never recycle one. Topic numbers on folder names reflect teaching order only.
 
 - [Specification](spec.csv) · S for a single sourced requirement. Include edition, reference and page. Preserve old rows when specifications change.

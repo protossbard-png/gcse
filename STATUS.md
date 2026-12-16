@@ -1,6 +1,8 @@
-# Where we are · 15 December 2026
+# Where we are · 16 December 2026
 
 **Phase 0 complete. Phase 1 ready. No audit work started.**
+
+**Scope update · [D14](decisions/programming.md)** · Practical Python belongs entirely to the separate programming project. Keep SQL, defensive design, testing, algorithms, pseudocode, tracing and exam-style programming concepts in GCSE.
 
 **Next task P1.1** · Open the [reference index](references/README.md). Check the current OCR J277 PDF against its qualification page, record the edition and date, then extract each requirement with its section and page into [the specification register](map/spec.csv). Preserve the distinction between required content and guidance. Leave teaching order unchanged. Next comes P1.2, comparing the workbook and organiser prompts.
 

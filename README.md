@@ -4,6 +4,8 @@ Start with [the dashboard](STATUS.md) for the current task. Read [working instru
 
 Build a complete two-year teaching collection for deaf secondary pupils. Keep the teacher’s board-led approach, give pupils early practice and let them construct their own organisers. Track classroom approval separately from production.
 
+Practical Python belongs entirely to the separate programming project. Keep SQL, defensive design, testing, algorithms, pseudocode, tracing and exam-style programming concepts in GCSE.
+
 ## Find your way
 
 - [Project brief](project/brief.md) and [roadmap](ROADMAP.md)

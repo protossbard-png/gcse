@@ -1,6 +1,6 @@
 # Project brief
 
-Provide a complete two-year OCR J277 course for deaf secondary pupils. A teacher should be able to open one topic folder, teach with the board and a few clear slides, check understanding and choose appropriate independent work. Keep the theory and programming strands of the supplied scheme. Agree material changes to sequencing with the teacher.
+Provide a complete two-year OCR J277 course for deaf secondary pupils. A teacher should be able to open one topic folder, teach with the board and a few clear slides, check understanding and choose appropriate independent work. Practical Python belongs entirely to the separate programming project. Keep SQL, defensive design, testing, algorithms, pseudocode, tracing and exam-style programming concepts in GCSE. Use both strands of the scheme to identify relevant content. Agree material changes to sequencing with the teacher.
 
 ## Learning sequence
 
@@ -14,4 +14,4 @@ Allow several lessons per topic. Keep language accessible while preserving subje
 
 ## Completion
 
-Production finishes when every current requirement has a teaching and practice route, assessment coverage has been checked, every planned resource including whole-course work and answers is provisional or better, and no unresolved release defect remains. Check the planned inventory against the curriculum before claiming 100%. Classroom approval is a separate teacher-led goal across roughly two years. Maintenance continues after production.
+Production finishes when every in-scope requirement has a teaching and practice route, assessment coverage has been checked, every planned resource including whole-course work and answers is provisional or better, and no unresolved release defect remains. Check the planned inventory against the curriculum before claiming 100%. Classroom approval is a separate teacher-led goal across roughly two years. Maintenance continues after production.

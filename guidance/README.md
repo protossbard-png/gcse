@@ -36,7 +36,7 @@ Map each item, solve it independently, allow valid alternatives and reconcile ma
 
 ## [Programming](../decisions/programming.md)
 
-Inspect existing work first. Run code and verify examples, traces, boundary cases and answers.
+Practical Python belongs entirely to the separate programming project. Keep SQL, defensive design, testing, algorithms, pseudocode, tracing and exam-style programming concepts in GCSE. Check SQL against sample records and verify traces, boundary cases and answers.
 
 ## Before release
 

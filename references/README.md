@@ -13,7 +13,7 @@
 
 ## Existing work for review
 
-- [Programming sequence](https://github.com/protossbard-png/programming), [workbook standard](https://github.com/protossbard-png/programming/blob/main/WORKBOOK_STYLE.md) and [Drive editions](https://drive.google.com/drive/folders/1MyNKQKHCA8T0oi9qACtsBHADqJV8PS8H). Foundations, Input Output and Casting, Selection and String Manipulation were present. Inspect the current chapter and teacher answers before reuse.
+- [Programming sequence](https://github.com/protossbard-png/programming), [workbook standard](https://github.com/protossbard-png/programming/blob/main/WORKBOOK_STYLE.md) and [Drive editions](https://drive.google.com/drive/folders/1MyNKQKHCA8T0oi9qACtsBHADqJV8PS8H). Foundations, Input Output and Casting, Selection and String Manipulation were present. External context only. Exclude practical Python materials from the GCSE inventory.
 - Saved files identified by title. Review before adopting or assigning status.
 
 - [OCR_GCSE_Searching_and_Sorting_Challenge_Mark_Scheme.docx](https://chatgpt.com/library?file_id=libfile_cf870d01484c8191934e6411d1bc219b&account_id=personal)

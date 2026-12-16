@@ -22,7 +22,7 @@ Each row gives the action and its completion evidence. Update the square and lin
 
 - [ ] P1.1 · Verify OCR edition and enter section, page and requirement for each J277 point in map/spec.csv · Requires P0.13
 - [ ] P1.2 · Compare Mapping, Overview, SOW and organiser slides against the register. Record omissions, overlap, duplicates and prerequisites with row or slide evidence · Requires P1.1
-- [ ] P1.3 · Resolve material sequence questions with the teacher. Publish the two-strand topic register and reconcile every requirement or explicit exception · Requires P1.2
+- [ ] P1.3 · Resolve material sequence questions with the teacher. Publish the in-scope topic register from both strands under [D14](decisions/programming.md) and reconcile every requirement or explicit exception · Requires P1.2
 
 ## 2 · Knowledge and skills
 
@@ -40,7 +40,7 @@ Each row gives the action and its completion evidence. Update the square and lin
 
 - [ ] P4.1 · Produce and check Primary Storage from teaching through assessment · Requires P3.3
 - [ ] P4.2 · Evaluate and refine the set, recording changes that apply to other topics · Requires P4.1
-- [ ] P4.3 · Test Data Capacity, Boolean Logic and Selection for calculations, logic and code. Reconcile prototype findings and update the inventory · Requires P4.2
+- [ ] P4.3 · Test Data Capacity, Boolean Logic and Selection for calculations, logic and pseudocode tracing. Reconcile prototype findings and update the inventory · Requires P4.2
 
 ## 5 · Production system
 

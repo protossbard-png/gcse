@@ -2,7 +2,7 @@
 
 D3 · Active · 15 December 2026
 
-Use current OCR J277 for scope and the supplied two strands for order. Produce the full course. Defer reform analysis.
+Use current OCR J277 for scope and the supplied two strands for order. Apply the [D14 scope decision](programming.md) to both strands. Defer reform analysis.
 
 ## Why
 

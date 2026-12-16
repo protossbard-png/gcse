@@ -2,6 +2,8 @@
 
 Read [STATUS.md](STATUS.md) and the relevant [roadmap](ROADMAP.md) rows at the current main branch before acting. Check [the brief](project/brief.md), [decisions](decisions/README.md), relevant subject files and [open work](project/work.csv). Use repository records over chat recollection. Check the current originals for file-specific questions. Never infer approval from silence.
 
+Practical Python belongs entirely to the separate programming project. Keep SQL, defensive design, testing, algorithms, pseudocode, tracing and exam-style programming concepts in GCSE. See [D14](decisions/programming.md).
+
 ## Respond to the teacher
 
 - “Where are we?” Give a short spoken-friendly summary of progress, active work, blockers and next action. Leave files unchanged.
