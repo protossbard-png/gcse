@@ -1,4 +1,48 @@
-# Source index · checked 15 December 2026
+# Source index · checked 16 December 2026
+
+## Teacher research · 16 December 2026
+
+[Private Google Drive collection](https://drive.google.com/drive/folders/1oIc2S0kKkSY8XlNEWguDqa8-WDz8Avv2) · 49 distinct PDFs from 19 uploads. Eight identical copies were excluded by SHA-256. Keep research separate from pupil files and OneDrive classroom exports. The links below require Drive access.
+
+Use the specification to establish scope and verify its edition against OCR at P1.1. Use the question guides to design original tasks, then compare mark allocations with the matching paper and scheme. Consult reports for misconceptions and exemplars for evidence of how answers were judged. Record year, component, question and page for each source used. Practical Python remains outside the GCSE production tracker.
+
+### [Specification and guides](https://drive.google.com/drive/folders/1J4KffplNAOJcwSZ9AeLLrl-ZZomfrjiK)
+
+- [OCR J277 Specification v3.1 May 2026.pdf](https://drive.google.com/file/d/1MKSMsTsIwCGBJSPMrsMPmg57Ub2KhT_b/view?usp=drivesdk)
+- [Question principles guide creating exam-style questions.pdf](https://drive.google.com/file/d/1vkXeeL81IFm9QuslsbN8N1JSjDYqig1v/view?usp=drivesdk)
+- [Understanding the assessment Exploring our question papers.pdf](https://drive.google.com/file/d/1jHfvE3gyxk089JRLaFmm-cXOVwXPMyE_/view?usp=drivesdk)
+
+### [Sample and practice](https://drive.google.com/drive/folders/1S5U2q5UC4P_7b7oXUvSyYf4CFoD1VGmu)
+
+- [Mark scheme Practice (J27701).pdf](https://drive.google.com/file/d/1FfY1a6W-DyvzOmCP4c87MjD6kWMmGOif/view?usp=drivesdk)
+- [Mark scheme Practice (J27702).pdf](https://drive.google.com/file/d/14PuyZ4m5-2DIiRpyB0haRaqrr742Z0vv/view?usp=drivesdk)
+- [Mark scheme Practice 2023 (J27702).pdf](https://drive.google.com/file/d/1OBOotVLqGunK-hMDoLjggHJckpU9n5gJ/view?usp=drivesdk)
+- [Question paper Practice (J27701).pdf](https://drive.google.com/file/d/1Vnvgq7Y1vvnctNTGSUym6k7m-IJZqnFl/view?usp=drivesdk)
+- [Question paper Practice (J27702).pdf](https://drive.google.com/file/d/1GrEhUQTFbJlawsw2IJzUJduXwPN3K9Fq/view?usp=drivesdk)
+- [Question paper Practice 2023 (J27702).pdf](https://drive.google.com/file/d/1s6MYbSDXjChuyGsxSUq6gzQZRS5PL0vL/view?usp=drivesdk)
+- [Sample question paper (J27701).pdf](https://drive.google.com/file/d/1vKtxnGU0JXTwrvi7AD0Log3b7acIJW2v/view?usp=drivesdk) · mark scheme starts on PDF page 13
+- [Sample question paper (J27702).pdf](https://drive.google.com/file/d/1w6RxgzAH-wD1p202kS81gGcCYPjEDfBA/view?usp=drivesdk) · mark scheme starts on PDF page 21
+
+### June series
+
+A dash means the upload contained no matching document.
+
+| Year | Component | Question paper | Mark scheme | Examiner report | Candidate exemplars |
+|---|---|---|---|---|---|
+| [2026](https://drive.google.com/drive/folders/11gFDE_F9CqtZvIIOzp7YWJPXQWEHufQT) | J277/01 | [Paper](https://drive.google.com/file/d/1-i2NMenI0r7JGgTwu38TMMFZgM3mBh24/view?usp=drivesdk) | [Scheme](https://drive.google.com/file/d/1qKeFBmAp44tsXl8cuLl0b4EkJwc_hD9p/view?usp=drivesdk) | [Report](https://drive.google.com/file/d/1T2V4zR49OjRgOj6xydPaorwnwng5rbhL/view?usp=drivesdk) | [Examples](https://drive.google.com/file/d/1Bk9u51K212pmlzyRjGpoBkTox3oXBrog/view?usp=drivesdk) |
+| [2026](https://drive.google.com/drive/folders/11gFDE_F9CqtZvIIOzp7YWJPXQWEHufQT) | J277/02 | [Paper](https://drive.google.com/file/d/14GiICIVnwmyFj9Zab6h2Aiu92VYwZWW6/view?usp=drivesdk) | — | [Report](https://drive.google.com/file/d/14UyKp92rjg4fv6ZBnb4jheCtx5pC8yl6/view?usp=drivesdk) | [Examples](https://drive.google.com/file/d/19gUTQUqwG4I2GxvfXTnB_sMfGdBnI0_F/view?usp=drivesdk) |
+| [2025](https://drive.google.com/drive/folders/1pMSF3G5E1eaZP0Mx4skeoLi8tZPm8fiQ) | J277/01 | [Paper](https://drive.google.com/file/d/1MGhydtEVPLnNZQi7zAncJo4r6Xffx0P9/view?usp=drivesdk) | [Scheme](https://drive.google.com/file/d/1g8ZHOse80WWXRVCwWCZp42v7P3lcXvPU/view?usp=drivesdk) | [Report](https://drive.google.com/file/d/13F80_XEkl3qpYGoOP9UFy7mPhJdio79s/view?usp=drivesdk) | — |
+| [2025](https://drive.google.com/drive/folders/1pMSF3G5E1eaZP0Mx4skeoLi8tZPm8fiQ) | J277/02 | [Paper](https://drive.google.com/file/d/1ECHJrilyWrj8CzAUIn00AMIvuEwwTOkH/view?usp=drivesdk) | [Scheme](https://drive.google.com/file/d/1K0qhuE-uck3htLeYm98xbbKdehw7IAMi/view?usp=drivesdk) | [Report](https://drive.google.com/file/d/1zZqDZXqHPAxuySakPpdhmK_kefaou4tv/view?usp=drivesdk) | — |
+| [2024](https://drive.google.com/drive/folders/1WXQrDwc56wQHWfg4giOzjfX_i0rz9tkU) | J277/01 | [Paper](https://drive.google.com/file/d/1fzpx1VvwxMI_fatp-R-OwxG4t2K2O95u/view?usp=drivesdk) | [Scheme](https://drive.google.com/file/d/1_XSn2ZmOLuJ95pkI4rDozxYVSuEDoWgm/view?usp=drivesdk) | [Report](https://drive.google.com/file/d/1g0I8nlpKkIOq14berdVemr_hC0uRcGQd/view?usp=drivesdk) | [Examples](https://drive.google.com/file/d/1cTHmX974JlkxAde1ivGKmXGD6ZuFqCCk/view?usp=drivesdk) |
+| [2024](https://drive.google.com/drive/folders/1WXQrDwc56wQHWfg4giOzjfX_i0rz9tkU) | J277/02 | [Paper](https://drive.google.com/file/d/19wXHlv0eM2KXJbAYWY7HaRpMP9cZJL_V/view?usp=drivesdk) | [Scheme](https://drive.google.com/file/d/1wTHbS1BubayS1SreW6NGuJb2a-zeUuNv/view?usp=drivesdk) | [Report](https://drive.google.com/file/d/1NrGR_DKYQbCz5HkYS7zamN-wiOQHlsg8/view?usp=drivesdk) | [Examples](https://drive.google.com/file/d/1VUqRCOKuxrXecEK6mE3BfqQfXuiCek2U/view?usp=drivesdk) |
+| [2023](https://drive.google.com/drive/folders/1y5NnZJENFSl5TO3AzCehhiytKV2sC7_F) | J277/01 | [Paper](https://drive.google.com/file/d/1OdZv7SLEoA95wTxeQ5spUlRBix7ar06Q/view?usp=drivesdk) | [Scheme](https://drive.google.com/file/d/1tecFD2fE52utfAdBVXN-Fr0045mkrFmw/view?usp=drivesdk) | [Report](https://drive.google.com/file/d/1dck0u09zl7zxgRlwUVYzSkEgNvXNVQ00/view?usp=drivesdk) | [Examples](https://drive.google.com/file/d/186Wgr4DCdXjhuz-P-7GAprEUdQEPOzZF/view?usp=drivesdk) |
+| [2023](https://drive.google.com/drive/folders/1y5NnZJENFSl5TO3AzCehhiytKV2sC7_F) | J277/02 | [Paper](https://drive.google.com/file/d/1dyoSUXId0qDqC1u6WNQXDKel4fRTriZS/view?usp=drivesdk) | [Scheme](https://drive.google.com/file/d/1Mm6LWwjXWCbPaaW7FBCYKsvkJRbOfi5b/view?usp=drivesdk) | [Report](https://drive.google.com/file/d/1P6cbgtSkuqDPPqHuyMeR720LEu7WCpBN/view?usp=drivesdk) | [Examples](https://drive.google.com/file/d/1iSsAswG1ENZ72kVcgALpi7FhbKDnDleg/view?usp=drivesdk) |
+| [2022](https://drive.google.com/drive/folders/1zKabiRAiDM5ZXbBvQRMI0Bp8RbI1XLGH) | J277/01 | [Paper](https://drive.google.com/file/d/1NqfhuIs00b4dlOQYKPSM0ziQmtYa2DTz/view?usp=drivesdk) | [Scheme](https://drive.google.com/file/d/1oZ8vh6By23iMxghU__4ahn8vnsGHxe4p/view?usp=drivesdk) | [Report](https://drive.google.com/file/d/1JTx92qh8RkM6UZ3kzHU2qgJJrjg7wkim/view?usp=drivesdk) | [Examples](https://drive.google.com/file/d/1Crgn-GBHsHgqhyZUE61CIpWEaS8df0Dk/view?usp=drivesdk) |
+| [2022](https://drive.google.com/drive/folders/1zKabiRAiDM5ZXbBvQRMI0Bp8RbI1XLGH) | J277/02 | [Paper](https://drive.google.com/file/d/12IPu2kWnHDFPnsogYTmzkHF7zBBuE-n-/view?usp=drivesdk) | [Scheme](https://drive.google.com/file/d/1Jcoyxoycv6khKi3XJ1Wd_n-h2Af-gfsn/view?usp=drivesdk) | [Report](https://drive.google.com/file/d/1cI3VIfKBaeT4WuhGHOiXXofchPJTh4wd/view?usp=drivesdk) | [Examples](https://drive.google.com/file/d/1YQSMaG_ODv6d1tvnoZ9B0_ubwdhKkhLY/view?usp=drivesdk) |
+
+Also supplied · [Braille transcript June 2026 (J27701).pdf](https://drive.google.com/file/d/1QoY2ZFRT6PRBEaOabgwq9jfrN7PCnquw/view?usp=drivesdk)
+
+The June 2026 J277/02 mark scheme and June 2025 exemplars for both components were absent. Treat these as gaps in the collection.
 
 ## Original snapshots
 
