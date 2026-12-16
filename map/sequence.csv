@@ -1,3 +1,3 @@
 topic,course_year,new_objective,prior_unit,retrieval
 T0009,1,"Explain the CPU’s role and cycle, compare performance factors and recognise embedded systems",,
-T0018,2,"Explain how components and registers support each stage and how shared memory affects performance",T0009,"Recall the cycle and why cache size matters, then explain which components support the work"
+T0018,2,"Explain how components and registers support each stage and how instructions and data share memory",T0009,"Recall the cycle and why cache size matters, then explain which components support the work"
