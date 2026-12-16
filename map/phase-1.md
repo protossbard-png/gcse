@@ -18,7 +18,7 @@ The scheme already has a place for each of the 26 numbered OCR content subsectio
 
 The [OCR qualification page](https://www.ocr.org.uk/qualifications/gcse/computer-science-j277-from-2020/) linked to [J277 version 3.1, May 2026](https://www.ocr.org.uk/Images/558027-specification-gcse-computer-science-j277.pdf) on 16 December. Its edition and 49-page length match the teacher's copy. The register uses **printed pages 6–21** in sections 2b and 2c. Add two to find the PDF page. The 157 rows are project-level summaries of content and required guidance, not an official OCR count or a list of lessons. All search and sort rows include recognition from code, understanding segments, prerequisites and execution on data.
 
-In audit.csv each S ID links to a proposed topic. Mapping numbers refer to column A of Mapping, not Excel row numbers. SOW rows refer to the detailed sheet, columns B–E for theory and G–J for the second strand. Commas denote multiple locations. A dash means no dedicated lesson row or matching organiser prompt was found. An asterisk marks an indirect slide link. Other slide references indicate related prompts, never proof of complete coverage. Look up an S ID in spec.csv for the target and a T ID in topics.csv for the teaching location. Later phases add individual learning and resource links. These 161 links include repeat visits to character representation and compression.
+In audit.csv each S ID links to a proposed topic. Mapping numbers refer to column A of Mapping, not Excel row numbers. SOW rows refer to the detailed sheet, columns B–E for theory and G–J for the second strand. Commas denote multiple locations. A dash means no dedicated lesson row or matching organiser prompt was found. An asterisk marks an indirect slide link. Other slide references indicate related prompts, never proof of complete coverage. Look up an S ID in spec.csv for the target and a T ID in topics.csv for the teaching location. Later phases add individual learning and resource links. These 162 links include the CPU cycle in both years, character representation and compression.
 
 ## Teaching order to confirm
 
@@ -28,12 +28,16 @@ The provisional 33 blocks follow the detailed SOW headings in each strand, prese
 - **Overview** repeats its main list at rows 2–24 and 28–50, skips label 8, places CPU once at 9 and Data Representation 2 after SQL. Rows 37–42 on the right also list defensive design, testing, algorithms, languages and IDE. SQL, testing, algorithms, languages and defensive design should share one source each across both views. A second appearance can signal retrieval without a second production obligation.
 - **Teacher clarification · 16 December 2026** · Use the posted Overview as the current baseline for review. Retain separate CPU and network units with their own objectives. The detailed SOW provides evidence of their content. Neither tab determines the final year boundary. See [D15](../decisions/curriculum.md).
 
-### Examples to test when reviewing the order
+### Confirmed CPU split
 
-- CPU components and architecture · Trace which register holds an address or data during a fetch. Pupils must recall what fetching achieves and how the processor uses memory. The new demand is distinguishing the roles of the registers.
+[Decision D16](../decisions/curriculum.md#d16--processors-and-cpu-architecture) fixes Processors in Year 1 and CPU Architecture in Year 2. Overview rows 9 and 35 show the same single heading in two copies of the list. Detailed SOW rows 47 and 95 use identical headings for different content. Mapping entry 1 spans both units. The year assignments in [the sequence register](sequence.csv) take precedence over those headings.
+
+### Revision links
+
+- CPU Architecture · Explain why the address of an instruction and the instruction itself are different, using MAR and MDR. Pupils must recall what fetching achieves and how the processor uses memory. The new demand is distinguishing the roles of the registers.
 - Network security · Give pupils a network diagram and ask them to justify where data needs protection and why. They must use their earlier understanding of clients, servers and connections to explain the risk and select a suitable protection.
 
-These examples illustrate the test. They do not assign either unit to a year.
+The network example remains a proposal.
 
 ## Workbook reconciliation
 
@@ -60,7 +64,7 @@ These examples illustrate the test. They do not assign either unit to a year.
 | 1–2 | Keep the examples and gate representations. Add application of algorithmic thinking to a problem and correction of a multi-gate diagram. |
 | 3 | Finish the incomplete trace instruction. For input 3 the repeated doubling gives 6, 12, 24, then 34 after adding 10. State a positive starting value to avoid a non-terminating loop for zero or negative values. Check the equal-to-20 and equal-to-30 routes. |
 | 4 | The binary search prompt asks for a linear search comparison. Correct the label and include sorted input, code recognition and traces for all five algorithms. |
-| 5 | Retain the performance questions. Add the second CPU task on the ALU, control unit, cache, registers and their contents. |
+| 5 | Use slide 5 for Processors. Create a separate CPU Architecture organiser covering components, registers and shared memory. |
 | 6–8 | Add file management to OS tasks, cache to primary storage and reliability to the secondary storage criteria. Slide 6 already names defragmentation and encryption despite different SOW examples. |
 | 9–10 | Retain translator comparisons and data calculations. Add IDE tasks separately. Slide 10 already supplies nibble, PB and text size. |
 | 11–12 | Add character and constants. Use OCR Exam Reference Language for examples here. Keep the practical Python part of slide 12 with the separate workbook. |

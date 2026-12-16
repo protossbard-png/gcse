@@ -7,7 +7,7 @@ GitHub main holds decisions, tracking, editable development sources, scripts and
 - [03 Whole course](https://drive.google.com/drive/folders/1J8vqkvTUJTVv6lTTEcVO-C4TdUMRzk0l)
 - [04 Teacher answers](https://drive.google.com/drive/folders/1jnjNxwlq2Z9MEy2eFC-ZPYVL9q8OHk2V)
 
-Give each unit its own folder named by stable ID and objective, e.g. T0009 CPU purpose and performance and T0018 CPU components and architecture. Keep lesson order in the teaching plan. Use the same topic subfolder under teacher answers. Use stable names such as 02 Primary storage - Introductory practice.docx. Use a within-unit resource number first, then topic and purpose. Track revisions in Git and the register. Use a stable resource ID and file link. Do not create final-final variants.
+Give each unit its own folder named by stable ID and objective, e.g. `T0009 Processors` and `T0018 CPU Architecture`. Keep lesson order in the teaching plan. Use the same topic subfolder under teacher answers. Use stable names such as 02 Primary storage - Introductory practice.docx. Use a within-unit resource number first, then topic and purpose. Track revisions in Git and the register. Use a stable resource ID and file link. Do not create final-final variants.
 
 For each resource record the editable master and classroom URL separately. If the Office file is the only editable master, use its Drive URL for both. If generated, edit its source and rebuild, reconcile manual classroom edits before replacement. Preserve Drive IDs wherever possible. Verify exported pages and versions after upload. Never silently overwrite a teacher edit.
 

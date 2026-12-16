@@ -7,7 +7,7 @@ T0005,Theory,5,Primary storage
 T0006,Theory,6,Secondary storage
 T0007,Theory,7,Data representation 1
 T0008,Theory,8,Data representation 2
-T0009,Theory,9,"CPU purpose, performance and embedded systems"
+T0009,Theory,9,Processors
 T0010,Theory,10,Networks
 T0011,Theory,11,Network hardware and connections
 T0012,Theory,12,The internet and protocols
@@ -16,7 +16,7 @@ T0014,Theory,14,Systems software
 T0015,Theory,15,Cultural and privacy issues
 T0016,Theory,16,Environmental and ethical impacts
 T0017,Theory,17,Legal issues and licensing
-T0018,Theory,18,CPU components and architecture
+T0018,Theory,18,CPU Architecture
 T0019,Theory,19,Visualising logic 2
 T0020,Exam concepts,1,"Variables, constants and data types"
 T0021,Exam concepts,2,"Sequence, operators and strings"
