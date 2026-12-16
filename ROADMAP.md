@@ -20,8 +20,8 @@ Each row gives the action and its completion evidence. Update the square and lin
 
 ## 1 · Curriculum audit
 
-- [ ] P1.1 · Verify OCR edition and enter section, page and requirement for each J277 point in map/spec.csv · Requires P0.13
-- [ ] P1.2 · Compare Mapping, Overview, SOW and organiser slides against the register. Record omissions, overlap, duplicates and prerequisites with row or slide evidence · Requires P1.1
+- [x] P1.1 · [Audit evidence](map/phase-1.md) · Verify OCR edition and enter section, page and requirement for each J277 point in map/spec.csv · Requires P0.13
+- [x] P1.2 · [Audit evidence](map/phase-1.md) · Compare Mapping, Overview, SOW and organiser slides against the register. Record omissions, overlap, duplicates and prerequisites with row or slide evidence · Requires P1.1
 - [ ] P1.3 · Resolve material sequence questions with the teacher. Publish the in-scope topic register from both strands under [D14](decisions/programming.md) and reconcile every requirement or explicit exception · Requires P1.2
 
 ## 2 · Knowledge and skills

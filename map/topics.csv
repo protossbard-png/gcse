@@ -1,1 +1,34 @@
 id,strand,position,title
+T0001,Theory,1,Boolean logic
+T0002,Theory,2,Data capacity
+T0003,Theory,3,Computational thinking
+T0004,Theory,4,Visualising logic 1
+T0005,Theory,5,Primary storage
+T0006,Theory,6,Secondary storage
+T0007,Theory,7,Data representation 1
+T0008,Theory,8,Data representation 2
+T0009,Theory,9,"CPU purpose, performance and embedded systems"
+T0010,Theory,10,Networks
+T0011,Theory,11,Network hardware and connections
+T0012,Theory,12,The internet and protocols
+T0013,Theory,13,Network security
+T0014,Theory,14,Systems software
+T0015,Theory,15,Cultural and privacy issues
+T0016,Theory,16,Environmental and ethical impacts
+T0017,Theory,17,Legal issues and licensing
+T0018,Theory,18,CPU components and architecture
+T0019,Theory,19,Visualising logic 2
+T0020,Exam concepts,1,"Variables, constants and data types"
+T0021,Exam concepts,2,"Sequence, operators and strings"
+T0022,Exam concepts,3,Selection
+T0023,Exam concepts,4,Iteration
+T0024,Exam concepts,5,Arrays
+T0025,Exam concepts,6,Subprograms
+T0026,Exam concepts,7,File handling
+T0027,Exam concepts,8,Records and SQL
+T0028,Exam concepts,9,Random number generation
+T0029,Exam concepts,10,Defensive design
+T0030,Exam concepts,11,Testing and debugging
+T0031,Exam concepts,12,Searching and sorting
+T0032,Exam concepts,13,Languages and translators
+T0033,Exam concepts,14,IDE tools

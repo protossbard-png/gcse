@@ -1,1 +1,158 @@
 id,edition,section,page,requirement
+S0001,J277 v3.1 May 2026,1.1.1,6,"Explain the CPU’s job and the actions in fetch, decode and execute."
+S0002,J277 v3.1 May 2026,1.1.1,6,Explain what the ALU calculates and compares.
+S0003,J277 v3.1 May 2026,1.1.1,6,Explain how the control unit coordinates execution.
+S0004,J277 v3.1 May 2026,1.1.1,6,Explain how cache supports the CPU during processing.
+S0005,J277 v3.1 May 2026,1.1.1,6,Explain why registers are needed during execution.
+S0006,J277 v3.1 May 2026,1.1.1,6,Distinguish an address from the contents stored there.
+S0007,J277 v3.1 May 2026,1.1.1,6,Identify the next instruction address held by the program counter.
+S0008,J277 v3.1 May 2026,1.1.1,6,Describe the address held by the MAR.
+S0009,J277 v3.1 May 2026,1.1.1,6,Describe the data or instruction being transferred via the MDR.
+S0010,J277 v3.1 May 2026,1.1.1,6,Describe intermediate results held in the accumulator.
+S0011,J277 v3.1 May 2026,1.1.2,6,Relate clock speed to performance.
+S0012,J277 v3.1 May 2026,1.1.2,6,Explain the effect of cache size.
+S0013,J277 v3.1 May 2026,1.1.2,6,Explain how core count and the suitability of parallel work interact.
+S0014,J277 v3.1 May 2026,1.1.2,6,Predict performance when several CPU characteristics change together.
+S0015,J277 v3.1 May 2026,1.1.3,6,Explain the purpose and typical characteristics of embedded systems.
+S0016,J277 v3.1 May 2026,1.1.3,6,Recognise examples and relate them to their intended tasks.
+S0017,J277 v3.1 May 2026,1.2.1,7,Explain why processing requires primary memory.
+S0018,J277 v3.1 May 2026,1.2.1,7,"Compare RAM and ROM, including volatility and ability to change contents."
+S0019,J277 v3.1 May 2026,1.2.1,7,Explain what a computer uses RAM for.
+S0020,J277 v3.1 May 2026,1.2.1,7,Explain the role of ROM in a computer.
+S0021,J277 v3.1 May 2026,1.2.1,7,Explain when virtual memory is needed and how data moves between RAM and secondary storage.
+S0022,J277 v3.1 May 2026,1.2.1,7,Relate cache to the role of primary storage.
+S0023,J277 v3.1 May 2026,1.2.2,7,Explain why secondary storage is needed.
+S0024,J277 v3.1 May 2026,1.2.2,7,"Distinguish optical, magnetic and solid-state storage and identify example media or devices."
+S0025,J277 v3.1 May 2026,1.2.2,7,"Compare capacity, speed, portability, durability, reliability and cost."
+S0026,J277 v3.1 May 2026,1.2.2,7,Justify a device and medium for a specified use.
+S0027,J277 v3.1 May 2026,1.2.3,8,"Convert between bits, nibbles, bytes and KB through PB using the correct factors."
+S0028,J277 v3.1 May 2026,1.2.3,8,Explain why computers represent data in binary.
+S0029,J277 v3.1 May 2026,1.2.3,8,Calculate storage for collections of files and compare it with fixed capacity.
+S0030,J277 v3.1 May 2026,1.2.3,8,Calculate text size from character count and bits per character.
+S0031,J277 v3.1 May 2026,1.2.3,8,Calculate image size from pixel dimensions and colour depth.
+S0032,J277 v3.1 May 2026,1.2.3,8,"Calculate sound size from samples per second, seconds and bits per sample."
+S0033,J277 v3.1 May 2026,1.2.4,8,"Convert between denary 0–255 and unsigned binary using one to eight bits, including leading zeros."
+S0034,J277 v3.1 May 2026,1.2.4,8,Identify the most and least significant bits.
+S0035,J277 v3.1 May 2026,1.2.4,8,Add two binary integers of up to eight bits and explain overflow.
+S0036,J277 v3.1 May 2026,1.2.4,8,Convert between denary and two-digit hexadecimal 00–FF.
+S0037,J277 v3.1 May 2026,1.2.4,8,Convert between binary and hexadecimal in both directions.
+S0038,J277 v3.1 May 2026,1.2.4,8,Perform left and right binary shifts and explain their effect on a value.
+S0039,J277 v3.1 May 2026,1.2.4,9,"Explain character sets, ordered binary codes and the number of codes possible with a given bit count."
+S0040,J277 v3.1 May 2026,1.2.4,9,Compare ASCII and Unicode and interpret character codes in context.
+S0041,J277 v3.1 May 2026,1.2.4,9,Explain pixel colours as binary values.
+S0042,J277 v3.1 May 2026,1.2.4,9,Explain the purpose of image metadata with examples.
+S0043,J277 v3.1 May 2026,1.2.4,9,Relate resolution and colour depth to image quality and file size.
+S0044,J277 v3.1 May 2026,1.2.4,9,Explain how analogue sound becomes binary samples.
+S0045,J277 v3.1 May 2026,1.2.4,9,"Interpret sample rate in Hz, duration in seconds and bit depth, relating each to size and relevant quality effects."
+S0046,J277 v3.1 May 2026,1.2.5,9,Explain why compression helps in a particular situation.
+S0047,J277 v3.1 May 2026,1.2.5,9,"Compare lossy and lossless methods by effect on data, trade-offs and suitability."
+S0048,J277 v3.1 May 2026,1.3.1,10,Distinguish LANs from WANs using examples.
+S0049,J277 v3.1 May 2026,1.3.1,10,Explain network performance factors including bandwidth and number of devices.
+S0050,J277 v3.1 May 2026,1.3.1,10,Compare client-server and peer-to-peer roles for given needs.
+S0051,J277 v3.1 May 2026,1.3.1,10,Explain how wireless access points and NICs connect devices.
+S0052,J277 v3.1 May 2026,1.3.1,10,Distinguish the jobs of switches and routers.
+S0053,J277 v3.1 May 2026,1.3.1,10,Choose transmission media for a network.
+S0054,J277 v3.1 May 2026,1.3.1,10,Describe the internet as connected networks.
+S0055,J277 v3.1 May 2026,1.3.1,10,Explain how DNS servers resolve the host in a URL to an IP address.
+S0056,J277 v3.1 May 2026,1.3.1,10,"Relate hosting, web servers and clients to requests and services."
+S0057,J277 v3.1 May 2026,1.3.1,10,Weigh benefits and drawbacks of remote cloud services.
+S0058,J277 v3.1 May 2026,1.3.1,10,Compare star and mesh layouts and justify a choice for a scenario.
+S0059,J277 v3.1 May 2026,1.3.2,11,"Compare and recommend Ethernet, Wi-Fi and Bluetooth connections."
+S0060,J277 v3.1 May 2026,1.3.2,11,Explain the role of encryption in protecting data across network connections.
+S0061,J277 v3.1 May 2026,1.3.2,11,Recognise IPv4 and IPv6 formats and explain IP addressing.
+S0062,J277 v3.1 May 2026,1.3.2,11,"Explain MAC address assignment, format and local use."
+S0063,J277 v3.1 May 2026,1.3.2,11,Explain standards and interoperability between products.
+S0064,J277 v3.1 May 2026,1.3.2,11,Define a communication protocol and explain the purpose and key features of TCP/IP.
+S0065,J277 v3.1 May 2026,1.3.2,11,Distinguish HTTP and HTTPS.
+S0066,J277 v3.1 May 2026,1.3.2,11,Explain FTP for file transfer.
+S0067,J277 v3.1 May 2026,1.3.2,11,Distinguish sending via SMTP and retrieving via POP or IMAP.
+S0068,J277 v3.1 May 2026,1.3.2,11,Explain the principle and benefits of protocol layers.
+S0069,J277 v3.1 May 2026,1.4.1,12,Explain the purpose and impact of malware.
+S0070,J277 v3.1 May 2026,1.4.1,12,Recognise social engineering including phishing and human vulnerability.
+S0071,J277 v3.1 May 2026,1.4.1,12,Explain the principle and risk of brute-force attacks.
+S0072,J277 v3.1 May 2026,1.4.1,12,Explain how denial of service affects availability.
+S0073,J277 v3.1 May 2026,1.4.1,12,Explain interception and theft of data.
+S0074,J277 v3.1 May 2026,1.4.1,12,Explain the concept and consequences of SQL injection.
+S0075,J277 v3.1 May 2026,1.4.2,12,Relate authorised penetration testing to finding weaknesses.
+S0076,J277 v3.1 May 2026,1.4.2,12,Explain the protective role and limitations of anti-malware software.
+S0077,J277 v3.1 May 2026,1.4.2,12,Relate firewall rules to network protection.
+S0078,J277 v3.1 May 2026,1.4.2,12,Explain protection through access levels.
+S0079,J277 v3.1 May 2026,1.4.2,12,Explain password protection.
+S0080,J277 v3.1 May 2026,1.4.2,12,Match encryption to confidentiality risks.
+S0081,J277 v3.1 May 2026,1.4.2,12,Relate physical security to unauthorised access.
+S0082,J277 v3.1 May 2026,1.5.1,13,Explain the operating system’s purpose and user interface features.
+S0083,J277 v3.1 May 2026,1.5.1,13,Relate allocation and movement of data in memory to multitasking.
+S0084,J277 v3.1 May 2026,1.5.1,13,"Explain peripheral management, drivers and data transfer with the processor."
+S0085,J277 v3.1 May 2026,1.5.1,13,"Explain account management, permissions and security."
+S0086,J277 v3.1 May 2026,1.5.1,13,"Describe how the OS manages names, folders, saving and moving files."
+S0087,J277 v3.1 May 2026,1.5.2,13,Explain why utility software performs additional maintenance tasks.
+S0088,J277 v3.1 May 2026,1.5.2,13,Explain the use of encryption utilities.
+S0089,J277 v3.1 May 2026,1.5.2,13,Explain why defragmentation can help appropriate storage.
+S0090,J277 v3.1 May 2026,1.5.2,13,Explain the purpose of compression utilities.
+S0091,J277 v3.1 May 2026,1.6.1,14,Discuss ethical consequences of digital technology for different groups.
+S0092,J277 v3.1 May 2026,1.6.1,14,Discuss legal consequences of digital technology.
+S0093,J277 v3.1 May 2026,1.6.1,14,Discuss cultural impacts using contrasting examples.
+S0094,J277 v3.1 May 2026,1.6.1,14,Discuss environmental impacts of technology in context.
+S0095,J277 v3.1 May 2026,1.6.1,14,Discuss privacy implications of digital technologies.
+S0096,J277 v3.1 May 2026,1.6.1,14,Explain the purpose and permitted or prohibited actions under the Data Protection Act 2018.
+S0097,J277 v3.1 May 2026,1.6.1,14,Explain the purpose and prohibited actions under the Computer Misuse Act 1990.
+S0098,J277 v3.1 May 2026,1.6.1,14,"Explain the purpose and restrictions of the Copyright, Designs and Patents Act 1988."
+S0099,J277 v3.1 May 2026,1.6.1,14,Explain why software licences are needed.
+S0100,J277 v3.1 May 2026,1.6.1,14,"Compare source access, modification rights and trade-offs in open-source and proprietary software and recommend a licence."
+S0101,J277 v3.1 May 2026,2.1.1,15,Use abstraction to retain relevant information when defining a problem.
+S0102,J277 v3.1 May 2026,2.1.1,15,Decompose problems into manageable parts.
+S0103,J277 v3.1 May 2026,2.1.1,15,Use algorithmic thinking to define and refine a solution.
+S0104,J277 v3.1 May 2026,2.1.2,15,"Identify inputs, processing and outputs for a problem."
+S0105,J277 v3.1 May 2026,2.1.2,15,Draw structure diagrams showing subdivisions and their relationships.
+S0106,J277 v3.1 May 2026,2.1.2,15,"Create, interpret, complete, correct and refine algorithms in pseudocode."
+S0107,J277 v3.1 May 2026,2.1.2,15,"Use flowcharts with flow lines, terminals, input/output, process, decision and subprogram symbols."
+S0108,J277 v3.1 May 2026,2.1.2,15,Interpret and construct algorithms using OCR reference language or a high-level language.
+S0109,J277 v3.1 May 2026,2.1.2,15,Use nested selection and iteration.
+S0110,J277 v3.1 May 2026,2.1.2,15,Identify syntax and logic errors and propose corrections.
+S0111,J277 v3.1 May 2026,2.1.2,15,Create and complete trace tables to follow algorithm execution.
+S0112,J277 v3.1 May 2026,2.1.3,16,"Explain, recognise and apply binary search, including the sorted-data prerequisite."
+S0113,J277 v3.1 May 2026,2.1.3,16,"Explain, recognise and apply linear search."
+S0114,J277 v3.1 May 2026,2.1.3,16,"Explain, recognise and apply bubble sort."
+S0115,J277 v3.1 May 2026,2.1.3,16,"Explain, recognise and apply merge sort."
+S0116,J277 v3.1 May 2026,2.1.3,16,"Explain, recognise and apply insertion sort."
+S0117,J277 v3.1 May 2026,2.2.1,17,"Use variables, constants and assignment appropriately."
+S0118,J277 v3.1 May 2026,2.2.1,17,Use inputs and outputs.
+S0119,J277 v3.1 May 2026,2.2.1,17,Follow and construct sequential operations.
+S0120,J277 v3.1 May 2026,2.2.1,17,Use selection to control execution.
+S0121,J277 v3.1 May 2026,2.2.1,17,Use count-controlled and condition-controlled loops.
+S0122,J277 v3.1 May 2026,2.2.1,17,"Apply addition, subtraction, multiplication, division, exponentiation, DIV and MOD."
+S0123,J277 v3.1 May 2026,2.2.1,17,"Use equality, inequality and ordered comparisons."
+S0124,J277 v3.1 May 2026,2.2.1,17,"Combine AND, OR and NOT in program conditions."
+S0125,J277 v3.1 May 2026,2.2.2,18,"Choose integer, real, Boolean, character or string types for a scenario."
+S0126,J277 v3.1 May 2026,2.2.2,18,Use casting and explain when a temporary type conversion helps.
+S0127,J277 v3.1 May 2026,2.2.3,18,Manipulate strings including concatenation and slicing.
+S0128,J277 v3.1 May 2026,2.2.3,18,"Use open, read, write and close operations in the correct sequence."
+S0129,J277 v3.1 May 2026,2.2.3,18,Use fields grouped into records.
+S0130,J277 v3.1 May 2026,2.2.3,18,"Query data with SELECT, FROM and WHERE and interpret the returned records."
+S0131,J277 v3.1 May 2026,2.2.3,18,Access and update fixed-length one-dimensional arrays.
+S0132,J277 v3.1 May 2026,2.2.3,18,"Use two-dimensional arrays, including tables of fields and records."
+S0133,J277 v3.1 May 2026,2.2.3,18,"Choose, define and call functions and procedures, including parameters and return values."
+S0134,J277 v3.1 May 2026,2.2.3,18,Distinguish local and global variables and constants.
+S0135,J277 v3.1 May 2026,2.2.3,18,Pass and return arrays in subprograms.
+S0136,J277 v3.1 May 2026,2.2.3,18,Generate and use random values within a required range.
+S0137,J277 v3.1 May 2026,2.3.1,19,Anticipate misuse and the range of likely inputs.
+S0138,J277 v3.1 May 2026,2.3.1,19,Design simple authentication to check user identity.
+S0139,J277 v3.1 May 2026,2.3.1,19,Design validation and decide how to deal with invalid inputs.
+S0140,J277 v3.1 May 2026,2.3.1,19,"Improve maintainability using subprograms, consistent names, indentation and appropriate comments."
+S0141,J277 v3.1 May 2026,2.3.2,19,Explain why testing is necessary and distinguish iterative and final testing.
+S0142,J277 v3.1 May 2026,2.3.2,19,Identify and distinguish syntax errors and logic errors by their effects.
+S0143,J277 v3.1 May 2026,2.3.2,19,Select normal and boundary inputs with expected outcomes.
+S0144,J277 v3.1 May 2026,2.3.2,19,Distinguish invalid values of the expected type from erroneous inputs of the wrong type.
+S0145,J277 v3.1 May 2026,2.3.2,19,Create or complete a test plan for the scenario.
+S0146,J277 v3.1 May 2026,2.3.2,19,Refine an algorithm in response to testing.
+S0147,J277 v3.1 May 2026,2.4.1,20,"Identify AND, OR and NOT symbols and construct or edit logic diagrams."
+S0148,J277 v3.1 May 2026,2.4.1,20,Produce truth tables for each gate.
+S0149,J277 v3.1 May 2026,2.4.1,20,Combine gates and translate between diagrams and expressions.
+S0150,J277 v3.1 May 2026,2.4.1,20,Use compound truth tables to solve a stated problem.
+S0151,J277 v3.1 May 2026,2.5.1,21,Explain differences and purposes of high-level and low-level languages.
+S0152,J277 v3.1 May 2026,2.5.1,21,Explain why translation is needed.
+S0153,J277 v3.1 May 2026,2.5.1,21,"Compare compiler and interpreter operation, advantages and drawbacks."
+S0154,J277 v3.1 May 2026,2.5.2,21,Explain how an IDE editor supports development.
+S0155,J277 v3.1 May 2026,2.5.2,21,Use diagnostics to locate and interpret errors.
+S0156,J277 v3.1 May 2026,2.5.2,21,Explain how a run-time environment supports testing.
+S0157,J277 v3.1 May 2026,2.5.2,21,Explain the role of integrated translators.

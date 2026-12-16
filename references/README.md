@@ -51,7 +51,7 @@ The teacher confirmed that no June 2025 candidate exemplars are available for ei
 
 ## Official J277
 
-- [Qualification page](https://www.ocr.org.uk/qualifications/gcse/computer-science-j277-from-2020/) and [specification PDF](https://www.ocr.org.uk/Images/558027-specification-gcse-computer-science-j277.pdf). Verify revision at P1.1 and record it in the register.
+- [Qualification page](https://www.ocr.org.uk/qualifications/gcse/computer-science-j277-from-2020/) and [specification PDF](https://www.ocr.org.uk/Images/558027-specification-gcse-computer-science-j277.pdf). P1.1 verified v3.1 (May 2026) on 16 December 2026. See [the curriculum audit](../map/phase-1.md).
 - [Assessment archive](https://www.ocr.org.uk/qualifications/gcse/computer-science-j277-from-2020/assessment/) · June 2025 and June 2024 each list J277/01 Computer systems and J277/02 Computational thinking, algorithms and programming. Use each paper with its matching mark scheme and examiner report. Modified papers are listed separately. Use earlier series for variety. Record paper, year and question in evidence. Respect restricted materials and create original questions.
 - [2023 systems report](https://www.ocr.org.uk/Images/704717-examiners-report-computer-systems.pdf) and [2023 programming report](https://www.ocr.org.uk/Images/704716-examiners-report-computational-thinking-algorithms-and-programming.pdf) for historical comparison.
 

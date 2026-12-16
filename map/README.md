@@ -1,5 +1,7 @@
 # Curriculum and resource map
 
+[Phase 1 findings](phase-1.md) · [Workbook cross-reference](audit.csv). Run `python3 tools/check_audit.py` with openpyxl to check the original workbook links. Topic positions are provisional until P1.3. The audit is a source comparison. Keep scope.csv for the individual learning requirements developed in Phase 2.
+
 Apply [D14](../decisions/programming.md) across both strands. Map all J277 concepts. Record any exclusively practical Python delivery separately in the audit notes with the relevant specification reference. Exclude practical Python files from the register and both completion measures.
 
 Use UTF-8 CSV, one row per record. Quote text containing commas. IDs use a permanent letter and four digits allocated in sequence. Keep IDs independent of ordering and OCR numbers. Never recycle one. Topic numbers on folder names reflect teaching order only.
