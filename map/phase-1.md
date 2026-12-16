@@ -26,7 +26,14 @@ The provisional 33 blocks follow the detailed SOW headings in each strand, prese
 
 - **Detailed SOW** places Data Representation 2 at rows 41–45 before CPU and networks. CPU purpose, performance and embedded systems sit at 47–52. Components and architecture return at 95–97. Visualising Logic returns at 99–101.
 - **Overview** repeats its main list at rows 2–24 and 28–50, skips label 8, places CPU once at 9 and Data Representation 2 after SQL. Rows 37–42 on the right also list defensive design, testing, algorithms, languages and IDE. SQL, testing, algorithms, languages and defensive design should share one source each across both views. A second appearance can signal retrieval without a second production obligation.
-- **Recommendation** · Keep the detailed sequence pending confirmation. Its two CPU visits have distinct goals and its rows give the clearest account of what each visit covers. If the Overview takes precedence, retain all content and change positions and ownership before production.
+- **Teacher clarification · 16 December 2026** · Use the posted Overview as the current baseline for review. Retain separate CPU and network units with their own objectives. The detailed SOW provides evidence of their content. Neither tab determines the final year boundary. See [D15](../decisions/curriculum.md).
+
+### Examples to test when reviewing the order
+
+- CPU components and architecture · Trace which register holds an address or data during a fetch. Pupils must recall what fetching achieves and how the processor uses memory. The new demand is distinguishing the roles of the registers.
+- Network security · Give pupils a network diagram and ask them to justify where data needs protection and why. They must use their earlier understanding of clients, servers and connections to explain the risk and select a suitable protection.
+
+These examples illustrate the test. They do not assign either unit to a year.
 
 ## Workbook reconciliation
 

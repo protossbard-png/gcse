@@ -1,10 +1,10 @@
 # Where we are · 16 December 2026
 
-**Phase 1 · Curriculum audit.** P1.1 and P1.2 complete. P1.3 awaits the teaching order decision.
+**Phase 1 · Curriculum audit.** P1.1 and P1.2 complete. P1.3 now focuses on the two-year sequence review.
 
 **Scope update · [D14](decisions/programming.md)** · Practical Python belongs entirely to the separate programming project. Keep SQL, defensive design, testing, algorithms, pseudocode, tracing and exam-style programming concepts in GCSE.
 
-**Next task P1.3** · Confirm which order to follow. The detailed SOW has two CPU visits and Data Representation 2 before networks. The Overview has one CPU block and Data Representation 2 after SQL. Check for the teacher’s response before asking again. Update the provisional topic positions and affected links, record the decision, resolve W0001 and run both checks. Then P2.1 starts with Primary Storage.
+**Next task P1.3** · Review the teacher’s current Overview order against the detailed SOW. Apply [D15](decisions/curriculum.md). Keep each unit distinct. Identify prerequisites and show which Year 1 knowledge each proposed Year 2 task requires. Flag gaps, uncertain placements and the year boundary for review. No timetable changes agreed. See W0002. Then P2.1 starts with Primary Storage.
 
 - [Audit findings](map/phase-1.md) · [157 requirement summaries](map/spec.csv) · [33 provisional topic blocks](map/topics.csv) · [161 evidence links](map/audit.csv).
 - Latest work · verified OCR J277 v3.1 (May 2026), compared all three workbook tabs and 19 organiser slides, and reconciled 88 numbered entries. See [roadmap](ROADMAP.md). Phases 2–8 pending.

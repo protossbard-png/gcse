@@ -15,5 +15,6 @@ Initial records capture the agreed direction on 15 December 2026. The practical 
 - [D11 · Assessment and answers](assessment.md)
 - [D14 · Practical Python boundary (replaces D12)](programming.md)
 - [D13 · Project management](management.md)
+- [D15 · Separate units and teaching order](curriculum.md#d15--separate-units-and-teaching-order)
 
 Append dated changes with a new ID, reason and affected learning or resource IDs. Mark the previous entry superseded and link its replacement. Update guidance and open a review for affected items in the same change. Label proposals separately until agreed. Operational defaults, including Drive staging, can be revised without rewriting the educational decisions.
